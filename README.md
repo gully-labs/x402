@@ -1,25 +1,20 @@
-<!-- gully-header:start -->
-<p align="center">
-  <a href="https://gullypay.xyz">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/gullypay-logo-ondark-1200w.png">
-      <img alt="Gully Pay" src=".github/assets/gullypay-logo-onlight-1200w.png" width="300">
-    </picture>
-  </a>
-</p>
-
-<p align="center"><b>x402 Web3 Payments: checkout, merchant OS and the glUSD stablecoin.</b></p>
-
-<p align="center">x402 HTTP payments protocol, the base of Gully Pay settlement on Gully Chain.</p>
+<!-- gully-header:start (generated: gully-labs/.github brand/readme, do not edit by hand) -->
+<a href="https://gullypay.xyz">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/x402-dark-narrow.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/x402-light-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/x402-dark.svg">
+    <img alt="Gully Pay: x402. x402: payments over HTTP. The x402 HTTP payments protocol, the base of Gully Pay settlement." src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/x402-light.svg" width="100%">
+  </picture>
+</a>
 
 <p align="center">
-  <a href="https://gullypay.xyz"><img src="https://img.shields.io/badge/gullypay.xyz-16B2FE?style=for-the-badge&labelColor=09131F&logo=googlechrome&logoColor=09131F" alt="Website"></a>
-  <a href="https://gullypay.xyz/docs"><img src="https://img.shields.io/badge/Docs-0B1524?style=for-the-badge&labelColor=09131F&logo=readthedocs&logoColor=16B2FE" alt="Docs"></a>
-  <a href="https://discord.com/invite/tY2ErsNNBp"><img src="https://img.shields.io/badge/Discord-0B1524?style=for-the-badge&labelColor=09131F&logo=discord&logoColor=5865F2" alt="Discord"></a>
-  <a href="https://x.com/Gully_Labs"><img src="https://img.shields.io/badge/@Gully__Labs-0B1524?style=for-the-badge&labelColor=09131F&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://gullypay.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/pay/site-dark.svg"><img alt="Website: gullypay.xyz" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/pay/site-light.svg" height="40"></picture></a>
+  <a href="https://gullypay.xyz/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/pay/docs-dark.svg"><img alt="Gully Pay docs" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/pay/docs-light.svg" height="40"></picture></a>
+  <a href="https://github.com/gully-labs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/pay/github-dark.svg"><img alt="Gully Labs on GitHub" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/pay/github-light.svg" height="40"></picture></a>
 </p>
 
-<p align="center"><sub>A Gully Pay fork of <a href="https://github.com/x402-foundation/x402">x402-foundation/x402</a>, maintained by <a href="https://gullylabs.xyz">Gully Labs</a>. It is used under its Apache-2.0 licence; the upstream LICENSE, copyright and attribution notices are kept unchanged. The upstream README follows below as published. Not affiliated with or endorsed by x402-foundation.</sub></p>
+<p align="center"><sub>A Gully Pay fork of <a href="https://github.com/x402-foundation/x402">x402-foundation/x402</a>, maintained by <a href="https://gullylabs.xyz">Gully Labs</a>. Used under its Apache-2.0 licence; the upstream LICENSE, copyright and attribution notices are kept unchanged. The upstream README follows below as published. Not affiliated with or endorsed by x402-foundation.</sub></p>
 
 ---
 <!-- gully-header:end -->
